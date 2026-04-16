@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route, NavLink } from 'react-router-dom';
 import PromptPage from './pages/PromptPage';
+import PromptDetailsPage from './pages/PromptDetailsPage';
 import DashboardPage from './pages/DashboardPage';
 import HistoryPage from './pages/HistoryPage';
 import './index.css';
@@ -40,6 +41,7 @@ export default function App() {
       <main className="app-container">
         <Routes>
           <Route path="/" element={<PromptPage />} />
+          <Route path="/prompt/:id" element={<PromptDetailsPage />} />
           <Route path="/dashboard" element={<DashboardPage />} />
           <Route path="/history" element={<HistoryPage />} />
         </Routes>

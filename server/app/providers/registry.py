@@ -60,11 +60,23 @@ def _build_registry():
             "description": "Google Gemini 2.0 Flash (fast, free tier)",
         }
 
-    # ── Mock Claude (always available — no API key needed) ───────
+    # ── Mock Models (always available — no API key needed) ───────
+    _PROVIDER_REGISTRY["mock-gpt4"] = {
+        "class": MockProvider,
+        "args": {"model_id": "mock-gpt4"},
+        "description": "Mock GPT-4 (simulated conversational responses)",
+    }
+    
     _PROVIDER_REGISTRY["mock-claude"] = {
         "class": MockProvider,
         "args": {"model_id": "mock-claude"},
         "description": "Mock Claude (simulated conversational responses)",
+    }
+    
+    _PROVIDER_REGISTRY["mock-gemini"] = {
+        "class": MockProvider,
+        "args": {"model_id": "mock-gemini"},
+        "description": "Mock Gemini (simulated conversational responses)",
     }
 
 
