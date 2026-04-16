@@ -1,0 +1,20 @@
+# Web framework (think Express but Python, with automatic docs)
+fastapi==0.115.12
+
+# ASGI server (think nodemon — runs your FastAPI app)
+uvicorn==0.34.2
+
+# Async MongoDB driver (think Mongoose but async-native)
+motor==3.7.0
+
+# Data validation (think Joi/Zod — validates request/response shapes)
+pydantic==2.11.1
+
+# Settings management (loads .env files like dotenv)
+pydantic-settings==2.9.1
+
+# CORS middleware
+python-multipart==0.0.20
+
+# For metrics computation (unpinned to find compatible wheel)
+numpy
